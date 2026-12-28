@@ -10,7 +10,7 @@ I am a **Computer Science Student** at **UNAM** (Facultad de Ciencias) 🇲🇽,
 
 I have a passion for building scalable solutions, whether it's low-level programming in **C**, object-oriented architecture in **Java**, or modern full-stack web applications.
 
-I'm an avid **Linux (Fedora)** user, an open-source enthusiast, and a problem-solver at heart. When I'm not coding, I'm likely editing multimedia content or learning about new web frameworks.
+I'm an avid **Linux (Fedora)** user, an open-source enthusiast, and a problem-solver at heart. When I'm not coding, I'm likely editing multimedia content or learning about new frameworks.
 
 Shape the future of tech together? 🌟
 
@@ -35,12 +35,6 @@ Shape the future of tech together? 🌟
 <code><img height="28" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" alt="tailwind"></code>
 
 <br/>
-
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" height="25" alt="Postgres" />
-<img src="https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=white" height="25" alt="Supabase" />
-<img src="https://img.shields.io/badge/Strapi-2F2E8B?style=flat-square&logo=strapi&logoColor=white" height="25" alt="Strapi" />
-<img src="https://img.shields.io/badge/DaVinci_Resolve-121212?style=flat-square&logo=davinciresolve&logoColor=white" height="25" alt="DaVinci" />
-<img src="https://img.shields.io/badge/Adobe_Audition-9999FF?style=flat-square&logo=adobe%20audition&logoColor=white" height="25" alt="Audition" />
 
 ### Projects and Dev Stuffs:
 
